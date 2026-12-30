@@ -1,5 +1,10 @@
 # Changelog
 
+## Version 1.1.0 - Enhancement release - 2026-12-30
+
+- Added supported Python versions: 3.12, 3.13, 3.14
+- Makefile cleanup: release_info.json lines removed
+
 ## [Version 1.0.5](https://github.com/dataiku/dss-plugin-amazon-rekognition/releases/tag/v1.0.5) - Bugfix release - 2025-02-14
 
 - Bump python supported version to 3.7, 3.8, 3.9, 3.10 and 3.11
