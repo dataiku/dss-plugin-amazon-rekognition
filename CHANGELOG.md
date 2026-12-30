@@ -6,6 +6,7 @@
 - Makefile cleanup: release_info.json lines removed
 - Updated boto3, fastcore and Pillow packages
 - Added setuptools<82.0.0 to requirements
+- Fixed text sizing compatibility with Pillow 10+
 
 ## [Version 1.0.5](https://github.com/dataiku/dss-plugin-amazon-rekognition/releases/tag/v1.0.5) - Bugfix release - 2025-02-14
 
