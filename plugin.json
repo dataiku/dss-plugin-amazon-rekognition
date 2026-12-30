@@ -1,20 +1,20 @@
 {
-    "id": "amazon-rekognition",
-    "version": "1.0.5",
-    "meta": {
-        "label": "Amazon Rekognition",
-        "category": "Computer Vision",
-        "description": "Use Amazon Rekognition APIs to perform Object Detection & Labeling, Text Detection and Unsafe Content Moderation on images",
-        "author": "Dataiku (Alex COMBESSIE, Joachim ZENTICI)",
-        "icon": "icon-amazon-rekognition icon-cloud",
-        "licenseInfo": "Apache Software License",
-        "url": "https://www.dataiku.com/product/plugins/amazon-rekognition/",
-        "tags": [
-            "AWS",
-            "Cloud",
-            "Image",
-            "Computer Vision"
-        ],
-        "supportLevel": "TIER2_SUPPORT"
-    }
+  "id": "amazon-rekognition",
+  "version": "1.1.0",
+  "meta": {
+    "label": "Amazon Rekognition",
+    "category": "Computer Vision",
+    "description": "Use Amazon Rekognition APIs to perform Object Detection & Labeling, Text Detection and Unsafe Content Moderation on images",
+    "author": "Dataiku (Alex COMBESSIE, Joachim ZENTICI)",
+    "icon": "icon-amazon-rekognition icon-cloud",
+    "licenseInfo": "Apache Software License",
+    "url": "https://www.dataiku.com/product/plugins/amazon-rekognition/",
+    "tags": [
+      "AWS",
+      "Cloud",
+      "Image",
+      "Computer Vision"
+    ],
+    "supportLevel": "TIER2_SUPPORT"
+  }
 }
