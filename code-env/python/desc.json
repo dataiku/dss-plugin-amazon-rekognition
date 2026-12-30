@@ -1,14 +1,17 @@
 {
-    "acceptedPythonInterpreters": [
-        "PYTHON36",
-        "PYTHON37",
-        "PYTHON38",
-        "PYTHON39",
-        "PYTHON310",
-        "PYTHON311"
-    ],
-    "forceConda": false,
-    "installCorePackages": true,
-    "corePackagesSet": "AUTO",
-    "installJupyterSupport": false
+  "acceptedPythonInterpreters": [
+    "PYTHON36",
+    "PYTHON37",
+    "PYTHON38",
+    "PYTHON39",
+    "PYTHON310",
+    "PYTHON311",
+    "PYTHON312",
+    "PYTHON313",
+    "PYTHON314"
+  ],
+  "forceConda": false,
+  "installCorePackages": true,
+  "corePackagesSet": "AUTO",
+  "installJupyterSupport": false
 }
