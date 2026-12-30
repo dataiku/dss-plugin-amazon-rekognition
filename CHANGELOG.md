@@ -4,7 +4,7 @@
 
 - Added supported Python versions: 3.12, 3.13, 3.14
 - Makefile cleanup: release_info.json lines removed
-- Updated boto3 and Pillow packages
+- Updated boto3, fastcore and Pillow packages
 - Added setuptools<82.0.0 to requirements
 
 ## [Version 1.0.5](https://github.com/dataiku/dss-plugin-amazon-rekognition/releases/tag/v1.0.5) - Bugfix release - 2025-02-14
